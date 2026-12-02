@@ -170,7 +170,11 @@ install(
     DESTINATION ${KDE_INSTALL_INCLUDEDIR}/KPim6/Libkdepim
     COMPONENT Devel
 )
-ecm_generate_qdoc(KPim6Libkdepim libkdepim.qdocconf)
+ecm_generate_qdoc(KPim6Libkdepim libkdepim.qdocconf
+    HEADERS
+        ${LIBKDEPIM_FILES}
+        libkdepim_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6Libkdepim
     PACKAGE_NAME "KPim6Libkdepim"
