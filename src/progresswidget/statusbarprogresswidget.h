@@ -8,10 +8,6 @@
 
   SPDX-License-Identifier: GPL-2.0-or-later
 */
-/*!
- *  A specialized progress widget class, heavily based on
- *  kio_littleprogress_dlg (it looks similar)
- */
 
 #include "kdepim_export.h"
 
@@ -33,6 +29,9 @@ class ProgressDialog;
  * \class KPIM::StatusbarProgressWidget
  * \inmodule Libkdepim
  * \inheaderfile KPIM/StatusbarProgressWidget
+ *
+ * A specialized progress widget class, heavily based on
+ * kio_littleprogress_dlg (it looks similar).
  */
 class KDEPIM_EXPORT StatusbarProgressWidget : public QFrame
 {

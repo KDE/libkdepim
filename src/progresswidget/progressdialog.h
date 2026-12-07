@@ -31,21 +31,16 @@ namespace KPIM
 class TransactionItem;
 class SSLLabel;
 
-/*!
- * \class KPIM::OverlayWidget
- * \inmodule Libkdepim
- * \inheaderfile KPIM/OverlayWidget
- *
- * This is a widget that can align itself with another one, without using a layout,
- * so that it can actually be on top of other widgets.
- * Currently the only supported type of alignment is "right aligned, on top of the other widget".
- *
- */
 class OverlayWidgetPrivate;
 /*!
  * \class KPIM::OverlayWidget
  * \inmodule Libkdepim
  * \inheaderfile Libkdepim/ProgressDialog
+ *
+ * This is a widget that can align itself with another one, without using a layout,
+ * so that it can actually be on top of other widgets.
+ * Currently the only supported type of alignment is "right aligned, on top of the other widget".
+ *
  */
 class KDEPIM_EXPORT OverlayWidget : public QFrame
 {

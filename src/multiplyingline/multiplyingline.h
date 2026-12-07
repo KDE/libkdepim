@@ -49,9 +49,9 @@ public:
 };
 
 /*!
- \class KPIM::MultiplyingLineData
+ \class KPIM::MultiplyingLine
  \inmodule Libkdepim
- \inheaderfile KPIM/MultiplyingLineData
+ \inheaderfile Libkdepim/MultiplyingLine
 
  \brief Abstract Base Class representing a line in the Multiplying line widget.
  This class (and its subclasses) represent the lines in the MultiplyingLineEditor. Users of the
