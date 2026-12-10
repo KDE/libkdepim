@@ -7,5 +7,4 @@ target_link_libraries(
     kcheckcomboboxtest_gui
     KPim6::Libkdepim
     KF6::I18n
-    KF6::Completion
 )
