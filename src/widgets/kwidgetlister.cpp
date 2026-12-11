@@ -26,7 +26,7 @@ using namespace KPIM;
 class Q_DECL_HIDDEN KWidgetLister::KWidgetListerPrivate
 {
 public:
-    KWidgetListerPrivate(KWidgetLister *qq)
+    explicit KWidgetListerPrivate(KWidgetLister *qq)
         : q(qq)
     {
     }

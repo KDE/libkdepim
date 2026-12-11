@@ -29,7 +29,7 @@ namespace KPIM
 class Q_DECL_HIDDEN KCheckComboBox::KCheckComboBoxPrivate
 {
 public:
-    KCheckComboBoxPrivate(KCheckComboBox *qq)
+    explicit KCheckComboBoxPrivate(KCheckComboBox *qq)
         : mSeparator(u',')
         , q(qq)
     {
