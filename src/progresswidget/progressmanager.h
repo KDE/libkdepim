@@ -195,7 +195,7 @@ public:
      * \brief Returns the progress item type.
      * \return the progress item type
      */
-    unsigned int typeProgressItem() const;
+    [[nodiscard]] unsigned int typeProgressItem() const;
     /*!
      * \brief Sets the progress item type.
      * \param type the progress item type
@@ -414,7 +414,7 @@ public:
      * \brief Returns the single top-level progress item if there is only one.
      * \return the single ProgressItem, or nullptr if none or more than one top-level item exists
      */
-    ProgressItem *singleItem() const;
+    [[nodiscard]] ProgressItem *singleItem() const;
 
     /*!
      * \brief Requests all listeners to show the progress dialog.
@@ -426,7 +426,7 @@ public:
      * \param id the unique identifier of the item
      * \return the ProgressItem with the given ID, or nullptr if not found
      */
-    ProgressItem *progressItem(const QString &id) const;
+    [[nodiscard]] ProgressItem *progressItem(const QString &id) const;
 
 Q_SIGNALS:
     /*!
